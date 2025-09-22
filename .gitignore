@@ -1,0 +1,32 @@
+# Root
+.DS_Store
+.env
+.env.* 
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Node
+node_modules/
+
+# Expo / RN caches
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Android native if generated
+android/.gradle/
+android/.idea/
+android/local.properties
+android/app/build/
+
+# iOS native if generated
+ios/Pods/
+ios/build/
+
+# Project subfolders
+backend/.env
+mobile/.env
+backend/node_modules/
+mobile/node_modules/
